@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# runtime data (user accounts + bookings)
+/data/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
